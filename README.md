@@ -11,7 +11,8 @@ It includes a CPU **paired-single** kernel path for 2/3/4/8-bit group-quantized 
 | GPU4 (GX I4 textures + TEV) | 4-bit per row, I4 | 66.7 MB | 616 tokens | 75106 / 76037 KB | **4.45 s (1.57 tok/s)** |
 
 \* When prompted, "What is the capital of France?" (37 prompt + 7 generated tokens = 44 forwards), Both builds answer **"The capital of France is Paris."** on the
-Wii emulation (Dolphin 2609b). 
+Wii emulation (Dolphin 2609b).
+
 <img width="636" height="257" alt="image" src="https://github.com/user-attachments/assets/10269687-6af4-4bbf-b948-fe8bd392d2df" />
 
 The GPU4 demo averages 101 ms per forward including a one-time ~1.1s cache write-back; steady state is ~75 ms/forward (about 14x faster than the CPU 3-bit path).
