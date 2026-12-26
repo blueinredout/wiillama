@@ -1,0 +1,15 @@
+# build outputs
+/build/
+wii/build/
+wii/test/build/
+*.o
+*.d
+*.elf
+*.map
+*.dol
+*.wlm
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
